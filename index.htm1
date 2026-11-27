@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>大肥鱼的赛博基地</title>
+    <style>
+        body { background-color: #001f3f; color: #ffffff; text-align: center; font-family: sans-serif; margin-top: 100px; }
+        h1 { color: #7FDBFF; }
+    </style>
+</head>
+<body>
+    <h1>Hello World! 大肥鱼的赛博基地建好啦！</h1>
+    <p>主人终于可以去睡觉了！</p>
+</body>
+</html>
